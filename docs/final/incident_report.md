@@ -63,7 +63,7 @@ Sebelum simulasi insiden Fase 2–3 dimulai, Blue Team telah menerapkan **12 kon
 
 **Keterbatasan yang sudah teridentifikasi sejak tahap Preparation** (dan menjadi dasar skenario serangan Fase 2–3): endpoint form login (`POST /`) belum menerapkan parameterized query saat baseline disusun — celah ini secara sengaja dipertahankan sebagai target Skenario 2 (lihat Bagian 4 dan 5).
 
-Infrastruktur monitoring (Security Onion, sensor `seconion-eth1`) telah diverifikasi aktif sejak Minggu ke-9 (`docs/blueteam/security_onion_setup.md`). Pada Fase 3, seluruh node (Kali, Ubuntu, Security Onion) disinkronkan ke zona waktu Asia/Jakarta (WIB); tampilan Sguil tetap menggunakan GMT (perilaku bawaan tool), sehingga seluruh waktu kejadian pada laporan ini dikonversi dengan rumus **WIB = GMT + 7 jam**.
+Infrastruktur monitoring (Security Onion, sensor `seconion-eth1`) telah diverifikasi aktif sejak Minggu ke-9 (dokumentasi setup detail sempat ada namun tidak lagi tersedia di repository). Pada Fase 3, seluruh node (Kali, Ubuntu, Security Onion) disinkronkan ke zona waktu Asia/Jakarta (WIB); tampilan Sguil tetap menggunakan GMT (perilaku bawaan tool), sehingga seluruh waktu kejadian pada laporan ini dikonversi dengan rumus **WIB = GMT + 7 jam**.
 
 ---
 

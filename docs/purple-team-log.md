@@ -75,4 +75,4 @@ Sesuai Bagian X, Panduan PBL Pertemuan ke-9. Log 5 tahap (Serang → Deteksi →
 
 ---
 
-**Status infrastruktur monitoring (prasyarat Purple Team Loop):** Security Onion (sensor `seconion-eth1`) sudah terverifikasi aktif memantau trafik ke Target Node sejak Minggu ke-9 — lihat `docs/blueteam/security_onion_setup.md` untuk detail setup & troubleshooting.
+**Status infrastruktur monitoring (prasyarat Purple Team Loop):** Security Onion (sensor `seconion-eth1`) sudah terverifikasi aktif memantau trafik ke Target Node sejak Minggu ke-9 (detail setup pernah didokumentasikan terpisah, namun berkasnya tidak lagi tersedia di repository).
